@@ -2,6 +2,11 @@
 
 All notable changes to the WPAMesh theme will be documented in this file.
 
+## [2.2.0] - 2026-12-15
+
+### Added
+- "One per line, no Copy all" option for the Copyable commands block. The MeshCore app pastes multiple lines as a single command, so its guides need per-line buttons only
+
 ## [2.1.1] - 2026-11-25
 
 ### Added

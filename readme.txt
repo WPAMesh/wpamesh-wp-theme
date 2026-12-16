@@ -53,6 +53,9 @@ Go to Appearance > Editor, click on any navigation menu in the sidebar, and edit
 
 For full changelog history, see CHANGELOG.md.
 
+= 2.2.0 =
+* Copyable commands block can drop the Copy all button, for MeshCore commands
+
 = 2.1.1 =
 * MeshCore packet count on the homepage, and the column renamed to Packets 24h (needs wpamesh-sites 0.3.1)
 
