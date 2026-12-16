@@ -1144,6 +1144,7 @@ p { margin: 0; }
         align-items: center;
         justify-content: space-between;
         gap: 12px;
+        min-height: 53px;
         padding: 8px 8px 8px 18px;
         background: var(--wpamesh-surface-2);
         border-bottom: 1px solid var(--wpamesh-border);

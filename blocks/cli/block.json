@@ -6,7 +6,7 @@
     "title": "Copyable commands",
     "category": "text",
     "icon": "editor-code",
-    "description": "Commands with a copy button on each line, or a config file with one copy button.",
+    "description": "Commands with a copy button on each line, with or without Copy all, or a config file with one copy button.",
     "textdomain": "wpamesh",
     "attributes": {
         "label": {

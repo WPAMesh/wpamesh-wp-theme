@@ -51,6 +51,7 @@
                     value: attributes.mode,
                     options: [
                         { value: 'lines', label: 'One per line, plus Copy all' },
+                        { value: 'lines-only', label: 'One per line, no Copy all' },
                         { value: 'file', label: 'One for the whole block (config files)' },
                     ],
                     onChange: ( mode ) => setAttributes( { mode } ),
